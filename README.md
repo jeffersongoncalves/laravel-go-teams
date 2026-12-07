@@ -2,6 +2,10 @@
 
 # Laravel Go Teams
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-teams?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-teams/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-teams/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-teams/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-teams?style=flat-square)](LICENSE.md)
+
 Teams for [Laravel for Go](https://go.laravel.com): personal teams, memberships, invitations by email and a current team per user, stored in the package's own tables. Users are referred to by their `int64` id, so it works with any user model.
 
 Go port of [jeffersongoncalves/laravel-teams](https://github.com/jeffersongoncalves/laravel-teams).
